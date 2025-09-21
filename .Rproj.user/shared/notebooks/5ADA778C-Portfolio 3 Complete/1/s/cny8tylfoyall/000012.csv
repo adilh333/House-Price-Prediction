@@ -1,0 +1,11 @@
+"0","
+#implementing XGB model
+train_matrix <- model.matrix(Price ~ . -1, data = train_data)
+test_matrix <- model.matrix(Price ~ . -1, data = test_data)
+train_target <- train_data$Price
+test_target <- test_data$Price
+dtrain <- xgb.DMatrix(data = train_matrix, label = train_target)
+"
+"2","Error in xgb.DMatrix(data = train_matrix, label = train_target) : 
+  could not find function ""xgb.DMatrix""
+"

@@ -1,0 +1,33 @@
+{
+    "id": "1B88CE48",
+    "path": "~/Portfolio 3/Portfolio 3 Complete.Rmd",
+    "project_path": "Portfolio 3 Complete.Rmd",
+    "type": "r_markdown",
+    "hash": "2851660935",
+    "contents": "",
+    "dirty": false,
+    "created": 1744994549829.0,
+    "source_on_save": false,
+    "relative_order": 4,
+    "properties": {
+        "tempName": "Untitled1",
+        "source_window_id": "",
+        "Source": "Source",
+        "cursorPosition": "188,0",
+        "scrollLine": "186",
+        "last_setup_crc32": "e8d3ae1bbb338d19",
+        "docOutlineVisible": "0",
+        "rmdVisualMode": "false",
+        "rmdVisualWrapConfigured": "true",
+        "rmdVisualModeLocation": "0:165.3333282470703",
+        "rmdVisualCollapsedChunks": ""
+    },
+    "folds": "",
+    "lastKnownWriteTime": 1745167693,
+    "encoding": "UTF-8",
+    "collab_server": "",
+    "source_window": "",
+    "last_content_update": 1747192696824,
+    "read_only": false,
+    "read_only_alternatives": []
+}
